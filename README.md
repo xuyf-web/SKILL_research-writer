@@ -2,6 +2,8 @@
 
 Interactive workflow for **data analysis**, supplemental **figure generation**, and **academic writing** from user-provided data directories: asset inventory → research narrative → analysis plan → execution → paper (Word) or slide report (PowerPoint).
 
+**GitHub**: [https://github.com/xuyf-web/SKILL_research-writer](https://github.com/xuyf-web/SKILL_research-writer)
+
 ## Features
 
 - Deep directory scan (tabular, NetCDF, images, notes, code) with explicit pause rules for ambiguity.
